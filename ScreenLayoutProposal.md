@@ -1,5 +1,5 @@
 ``
-    | Screen is 32x24 chars
+    | Screen is 32x24 chars::
     | 0123456789012345678901
     | 
     | Time XXXXX Score XXXXX
