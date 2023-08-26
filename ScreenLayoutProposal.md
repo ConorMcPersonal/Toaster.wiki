@@ -1,29 +1,29 @@
-```Screen is 32x24 chars::
-    | 0123456789012345678901
-    | 
-    | Time XXXXX Score XXXXX
-    | 
-    |            Order Queue
-    | Slot 1     Ham Melt
-    | XXXXXXXX   Brown Toast
-    | XXXXXXXX   Bagel
-    |           White Toast
-    | 
-    | Slot 2
-    | XXXXXXXX 
-    | XXXXXXXX
-    |            Commands
-    |            White Bread
-    | Slot 3     Slot 1
-    | XXXXXXXX   Toast it!
-    | XXXXXXXX
-    | 
-    | 
-    | Slot 4
-    | XXXXXXXX
-    | XXXXXXXX
-    | 
-    | 
-    | 
-    | ---------------
+```Screen is 32x24 chars
+    | 01234567890123456789012345678901 |
+    | -------------------------------- |
+    | Time XXXXX          Score XXXXXX | 1
+    |                                  | 2
+    |                  Order Queue     | 3
+    | Slot 1 W         Cheese melt     | 4
+    | XXXXXXXX         Brown toast     | 5
+    | XXXXXXXX         baGel           | 6
+    |                  White toast     | 7
+    |                                  | 8
+    | Slot 2 G                         | 9
+    | XXXXXXXX                         | 10
+    | XXXXXXXX                         | 11
+    |                  Commands        | 12
+    |                  Brown Bread     | 13
+    | Slot 3 C         Slot 4          | 14
+    | XXXXXXXX         Toast it!       | 15
+    | XXXXXXXX         Slot 2          | 16
+    |                  Pop it!         | 17
+    |                                  | 18
+    | Slot 4                           | 19
+    | XXXXXXXX                         | 20
+    | XXXXXXXX                         | 21
+    |                                  | 22
+    |                                  | 23
+    |                                  | 24
+    | -------------------------------  |
 ```
