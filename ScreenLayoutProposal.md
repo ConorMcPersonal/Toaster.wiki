@@ -2,7 +2,7 @@ Just a proposal at this stage - please add/move as you see fit.
 Note slot indicator bars can't span across rows 8/9, 16/17.  That would complicate the coding and make them slower.
 
 ```Screen is 32x24 chars
-    | 01234567890123456789012345678901 |
+    | 12345678901234567890123456789012 |
     | -------------------------------- |
     | Time XXXXX          Score XXXXXX | 1
     |                                  | 2
